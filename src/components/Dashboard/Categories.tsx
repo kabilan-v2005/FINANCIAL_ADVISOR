@@ -13,7 +13,7 @@ const Categories = ({ data }: CategoriesProps) => {
           <div key={category.name} className="budget-row">
             <div>
               <strong>{category.name}</strong>
-              <div className="muted">{category.pct.toFixed(1)}%</div>
+              <div className="muted">{(category.pct || 0).toFixed(1)}%</div>
             </div>
             <div>₹{category.amount.toLocaleString()}</div>
           </div>
