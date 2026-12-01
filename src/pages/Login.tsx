@@ -64,7 +64,7 @@ const Login: React.FC = () => {
             </svg>
           </div>
           <h1 className="auth-title">FinSight</h1>
-          <p className="auth-subtitle">AI-Powered ekfbakfbksab Finance Advisor</p>
+          <p className="auth-subtitle">AI-Powered Finance Advisor</p>
         </div>
 
         <form onSubmit={handleSubmit} className="auth-form">
